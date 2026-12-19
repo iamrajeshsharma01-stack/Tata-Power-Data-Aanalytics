@@ -1,45 +1,91 @@
 # Tata-Power-Data-Aanalytics
-Tata Power – Energy Consumption & Operations Analysis
+
+Tata Power – EV Charging Analytics Project
 
 Project Overview
 
-A comprehensive Data Analytics project focused on analyzing Tata Power data through four interactive dashboards. The project involves data preparation, advanced analysis, complex problem-solving, KPI development, and business intelligence.
+This project focuses on analyzing Tata Power EV charging operations using Microsoft Excel. It includes four interactive dashboards designed to understand charging performance, station utilization, customer behavior, and financial performance.
 
-Key Project Activities
+The project uses structured data, Pivot Tables, KPIs, calculations, and visualizations to generate meaningful business insights and support data-driven decision-making.
 
-- Created four interactive dashboards.
-- Performed data cleaning and data preparation.
-- Developed advanced Pivot Tables.
-- Solved complex analytical questions.
-- Created DAX measures for business calculations.
-- Designed KPI cards to track key performance indicators.
-- Used interactive charts, filters, and visualizations.
-- Analyzed trends and performance to generate business insights.
+Project Objectives
+
+- Analyze EV charging sessions and energy consumption.
+- Evaluate station-wise performance and utilization.
+- Understand customer charging patterns and behavior.
+- Analyze revenue and financial performance.
+- Evaluate investment returns and future charging infrastructure requirements.
 
 Tools & Technologies
 
 - Microsoft Excel
-- Power BI
-- DAX
 - Pivot Tables
+- Excel formulas and calculations
+- Charts and data visualization
+- Interactive dashboards and filters
 
-Key Skills
+Dashboard Overview
 
-- Data Cleaning
-- Data Analysis
-- Data Visualization
-- Dashboard Development
-- KPI Tracking
-- Data Modelling
-- Analytical Problem Solving
-- Business Intelligence
+1. Business & Usage Overview
 
-Project Objective
+Analyzes overall charging operations, including:
 
-To transform raw energy and operational data into meaningful insights and support data-driven decision-making through interactive dashboards.
+- Total charging sessions
+- Total energy consumed
+- Total revenue
+- Active customers
+- Average revenue per session
+- Average energy consumption per session
 
-Author
+2. Station Utilization & Operational Efficiency
 
-Rajesh Sharma
+Focuses on station-level performance:
 
-Aspiring Data Analyst
+- Sessions per station
+- Sessions per plug
+- Station-wise energy consumption
+- District-wise station performance
+- Plug utilization analysis
+
+3. Customer & Demand Behavior
+
+Examines customer patterns and charging behavior:
+
+- Unique customers
+- Sessions per customer
+- Average energy per customer
+- Revenue per customer
+- Income-tier and car-model analysis
+
+4. Financial Performance & Expansion Strategy
+
+Evaluates investment and expansion opportunities:
+
+- Capital expenditure (CAPEX)
+- Annual revenue and EBITDA
+- Payback period
+- Five-year ROI
+- Existing charging infrastructure
+- Projected EV demand and demand-supply gap
+
+Key Skills Demonstrated
+
+- Data analysis and interpretation
+- KPI development
+- Pivot Table analysis
+- Dashboard creation
+- Business problem analysis
+- Financial and operational analysis
+- Data-driven recommendations
+
+Project Files
+
+- "tata power project.xlsx" – Excel workbook containing the analysis, Pivot Tables, and four dashboards.
+- "presentation_tata_power.pdf" – Project presentation.
+- "README.md" – Project documentation.
+
+Conclusion
+
+This project demonstrates how data analytics can help evaluate EV charging operations, understand customer demand, monitor financial performance, and identify opportunities for infrastructure expansion.
+
+Project Type: Data Analytics | EV Charging | Business Intelligence
